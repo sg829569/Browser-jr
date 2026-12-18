@@ -1,0 +1,18 @@
+{"logTime": "0922/220630", "session": "START"}
+{"logTime": "0922/220646", "session": "END"}
+{"logTime": "0922/222702", "session": "START"}
+{"logTime": "0922/222731", "session": "END"}
+{"logTime": "0922/231336", "session": "START"}
+{"logTime": "0922/231355", "session": "END"}
+{"logTime": "0923/132124", "session": "START"}
+{"logTime": "0923/132358", "session": "END"}
+{"logTime": "0923/133146", "session": "START"}
+{"logTime": "0923/133208", "session": "END"}
+{"logTime": "1006/201003", "session": "START"}
+{"logTime": "1006/202241", "session": "END"}
+{"logTime": "1006/202308", "session": "START"}
+{"logTime": "1006/202339", "level": "INFO", "location": "components\\sessions\\core\\command_storage_manager.cc:222 operator()", "message": "No valid session file found: SessionRestore"}
+{"logTime": "1006/202339", "level": "INFO", "location": "components\\sessions\\core\\command_storage_manager.cc:222 operator()", "message": "Last session file not found for SessionType : SessionRestore"}
+{"logTime": "1006/202351", "session": "END"}
+{"logTime": "1006/203257", "session": "START"}
+{"logTime": "1006/203447", "session": "END"}
